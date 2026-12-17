@@ -61,21 +61,21 @@
 		if ( sub.package_name ) {
 			parts.push( sub.package_name );
 		}
-		parts.push( 'Status: ' + sub.status );
+		parts.push( ( i18n.statusLabel || 'Status:' ) + ' ' + sub.status );
 		if ( sub.billing_cycle ) {
-			parts.push( 'Cycle: ' + sub.billing_cycle );
+			parts.push( ( i18n.cycleLabel || 'Cycle:' ) + ' ' + sub.billing_cycle );
 		}
 		if ( sub.provider ) {
-			parts.push( 'Provider: ' + sub.provider );
+			parts.push( ( i18n.providerLabel || 'Provider:' ) + ' ' + sub.provider );
 		}
 
 		line.text( parts.join( ' | ' ) );
 
 		if ( sub.cancel_at_period_end ) {
-			meta.text( 'Cancellation is scheduled for the end of your billing period.' );
+			meta.text( i18n.cancelScheduled || 'Cancellation is scheduled for the end of your billing period.' );
 			cancelBtn.hide();
 		} else {
-			meta.text( sub.current_period_end ? ('Current period ends: ' + sub.current_period_end) : '' );
+			meta.text( sub.current_period_end ? ( ( i18n.periodEnds || 'Current period ends:' ) + ' ' + sub.current_period_end ) : '' );
 			if ( sub.cancellable ) {
 				cancelBtn.show();
 			} else {
@@ -155,7 +155,7 @@
 				$( '#direct-preview' ).show();
 				$( '#btn-integrate-direct' ).show();
 			} else {
-				showNotice( '#direct-notice', 'error', res.data ? res.data.message : 'Error' );
+				showNotice( '#direct-notice', 'error', res.data ? res.data.message : ( i18n.error || 'Error' ) );
 			}
 		}).fail( function() {
 			btn.prop( 'disabled', false ).text( i18n.save );
@@ -173,7 +173,7 @@
 				showNotice( '#direct-notice', 'success', res.data.message );
 				setTimeout( function() { location.reload(); }, 800 );
 			} else {
-				showNotice( '#direct-notice', 'error', res.data ? res.data.message : 'Error' );
+				showNotice( '#direct-notice', 'error', res.data ? res.data.message : ( i18n.error || 'Error' ) );
 			}
 		}).fail( function() {
 			btn.prop( 'disabled', false ).text( i18n.integrate );
@@ -226,7 +226,7 @@
 				$.each( embeds, function( i, e ) {
 					var label = e.name + ( e.prompt_name ? ' (' + e.prompt_name + ')' : '' );
 					if ( ! e.is_active ) {
-						label += ' [inactive]';
+						label += ' [' + ( i18n.inactive || 'inactive' ) + ']';
 					}
 					html += '<div class="prompterless-list-item" role="button" tabindex="0" data-id="' + $( '<span>' ).text( e.embed_id ).html() + '" data-name="' + $( '<span>' ).text( e.name ).html() + '">';
 					html += '<strong>' + $( '<span>' ).text( label ).html() + '</strong>';
@@ -270,7 +270,7 @@
 				showNotice( '#app-notice', 'success', res.data.message );
 				setTimeout( function() { location.reload(); }, 800 );
 			} else {
-				showNotice( '#app-notice', 'error', res.data ? res.data.message : 'Error' );
+				showNotice( '#app-notice', 'error', res.data ? res.data.message : ( i18n.error || 'Error' ) );
 			}
 		}).fail( function() {
 			btn.prop( 'disabled', false ).text( i18n.integrate );
@@ -322,7 +322,7 @@
 		}, function( res ) {
 			btn.prop( 'disabled', false ).text( i18n.requestCancel || 'Request Cancellation' );
 			if ( res.success ) {
-				showNotice( '#subscription-notice', 'success', (res.data && res.data.message) ? res.data.message : 'Cancellation request sent.' );
+				showNotice( '#subscription-notice', 'success', (res.data && res.data.message) ? res.data.message : ( i18n.cancelSent || 'Cancellation request sent.' ) );
 				fetchSubscriptionStatus();
 			} else {
 				showNotice( '#subscription-notice', 'error', res.data ? res.data.message : ( i18n.requestFailedShort || 'Request failed.' ) );
@@ -345,7 +345,7 @@
 				window.location.reload();
 			} else {
 				btn.prop( 'disabled', false ).text( i18n.resetPlugin );
-				alert( res.data ? res.data.message : 'Error' );
+				alert( res.data ? res.data.message : ( i18n.error || 'Error' ) );
 			}
 		});
 	});
@@ -356,7 +356,7 @@
 			if ( res.success && res.data.scraped && res.data.file ) {
 				var f = res.data.file;
 				$( '#scraper-status' ).show();
-				$( '#scraper-pages-count' ).text( f.pages_scraped + ' pages' );
+				$( '#scraper-pages-count' ).text( ( i18n.pagesCount || '%d pages' ).replace( '%d', f.pages_scraped ) );
 				$( '#scraper-date' ).text( '• ' + f.created_at );
 				$( '#btn-scrape' ).text( i18n.resyncWebsite );
 			}
@@ -381,7 +381,7 @@
 				checkScrapeStatus();
 			} else {
 				btn.text( i18n.syncWebsite );
-				showNotice( '#scraper-notice', 'error', res.data ? res.data.message : 'Error' );
+				showNotice( '#scraper-notice', 'error', res.data ? res.data.message : ( i18n.error || 'Error' ) );
 			}
 		}).fail( function() {
 			btn.prop( 'disabled', false ).text( i18n.syncWebsite );

@@ -1,0 +1,655 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Prompterless 3.2.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 ? 4 : 5);\n"
+"X-Domain: prompterless\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: prompterless-chat.php:3 prompterless-chat.php:7
+#: admin/class-prompterless-admin.php:68 admin/class-prompterless-admin.php:69
+#: admin/class-prompterless-admin.php:192
+msgid "Prompterless"
+msgstr "Prompterless"
+
+#. Plugin URI of the plugin
+#: prompterless-chat.php:4
+msgid "https://prompterless.com/lp/wordpress-chatbot"
+msgstr "https://prompterless.com/lp/wordpress-chatbot"
+
+#. Description of the plugin
+#: prompterless-chat.php:5
+msgid ""
+"Add an AI-powered chat widget to your WordPress site and sync your content "
+"for smarter AI answers."
+msgstr ""
+"أضف أداة دردشة بالذكاء الاصطناعي إلى موقع WordPress الخاص بك وزامن محتواك "
+"للحصول على إجابات أدق."
+
+#. Author URI of the plugin
+#: prompterless-chat.php:8
+msgid "https://prompterless.com"
+msgstr "https://prompterless.com"
+
+#: admin/class-prompterless-admin.php:116
+#: admin/class-prompterless-admin.php:543
+msgid "Please enter an Embed Widget ID."
+msgstr "يرجى إدخال معرّف الأداة."
+
+#: admin/class-prompterless-admin.php:117
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+#: admin/class-prompterless-admin.php:118
+#: admin/class-prompterless-admin.php:280
+msgid "Save"
+msgstr "حفظ"
+
+#: admin/class-prompterless-admin.php:119
+msgid "Integrating…"
+msgstr "جارٍ الدمج…"
+
+#: admin/class-prompterless-admin.php:120
+#: admin/class-prompterless-admin.php:286
+#: admin/class-prompterless-admin.php:326
+msgid "Integrate"
+msgstr "دمج"
+
+#: admin/class-prompterless-admin.php:121
+msgid "Please fill in all fields."
+msgstr "يرجى ملء جميع الحقول."
+
+#: admin/class-prompterless-admin.php:122
+msgid "Logging in…"
+msgstr "جارٍ تسجيل الدخول…"
+
+#: admin/class-prompterless-admin.php:123
+#: admin/class-prompterless-admin.php:352
+msgid "Login"
+msgstr "تسجيل الدخول"
+
+#: admin/class-prompterless-admin.php:124
+msgid "Connected!"
+msgstr "تم الاتصال!"
+
+#: admin/class-prompterless-admin.php:125
+msgid "Login failed."
+msgstr "فشل تسجيل الدخول."
+
+#: admin/class-prompterless-admin.php:126
+msgid "Loading your widgets…"
+msgstr "جارٍ تحميل أدواتك…"
+
+#: admin/class-prompterless-admin.php:127
+msgid "No widgets found. Create one in your Prompterless dashboard."
+msgstr "لم يتم العثور على أي أداة. أنشئ واحدة من لوحة تحكم Prompterless."
+
+#: admin/class-prompterless-admin.php:128
+msgid "Could not load widgets. Please try again."
+msgstr "تعذّر تحميل الأدوات. يرجى المحاولة مرة أخرى."
+
+#: admin/class-prompterless-admin.php:129
+msgid "Please select a widget first."
+msgstr "يرجى اختيار أداة أولاً."
+
+#: admin/class-prompterless-admin.php:130
+msgid "Disconnect your account?"
+msgstr "هل تريد فصل حسابك؟"
+
+#: admin/class-prompterless-admin.php:131
+msgid ""
+"Are you sure? This will disconnect your account and reset all "
+"configurations."
+msgstr "هل أنت متأكد؟ سيؤدي هذا إلى فصل حسابك وإعادة تعيين جميع الإعدادات."
+
+#: admin/class-prompterless-admin.php:132
+msgid "Resetting…"
+msgstr "جارٍ إعادة التعيين…"
+
+#: admin/class-prompterless-admin.php:133
+#: admin/class-prompterless-admin.php:402
+#: admin/class-prompterless-admin.php:405
+msgid "Reset Plugin"
+msgstr "إعادة تعيين الإضافة"
+
+#: admin/class-prompterless-admin.php:134
+msgid "Re-sync Website Content"
+msgstr "إعادة مزامنة محتوى الموقع"
+
+#: admin/class-prompterless-admin.php:135
+msgid ""
+"Sync your website content? This may take a moment depending on the number of"
+" pages."
+msgstr "هل تريد مزامنة محتوى موقعك؟ قد يستغرق ذلك بعض الوقت حسب عدد الصفحات."
+
+#: admin/class-prompterless-admin.php:136
+msgid "Syncing…"
+msgstr "جارٍ المزامنة…"
+
+#: admin/class-prompterless-admin.php:137
+#: admin/class-prompterless-admin.php:390
+msgid "Sync Website Content"
+msgstr "مزامنة محتوى الموقع"
+
+#: admin/class-prompterless-admin.php:138
+msgid "Request failed. Please try again."
+msgstr "فشل الطلب. يرجى المحاولة مرة أخرى."
+
+#: admin/class-prompterless-admin.php:139
+msgid "Request failed."
+msgstr "فشل الطلب."
+
+#: admin/class-prompterless-admin.php:140
+msgid "Deactivating…"
+msgstr "جارٍ التعطيل…"
+
+#: admin/class-prompterless-admin.php:141
+#: admin/class-prompterless-admin.php:222
+msgid "Deactivate"
+msgstr "تعطيل"
+
+#: admin/class-prompterless-admin.php:142
+msgid "Loading subscription status…"
+msgstr "جارٍ تحميل حالة الاشتراك…"
+
+#: admin/class-prompterless-admin.php:143
+msgid "No active paid subscription found."
+msgstr "لا يوجد اشتراك مدفوع نشط."
+
+#: admin/class-prompterless-admin.php:144
+msgid "Requesting cancellation…"
+msgstr "جارٍ طلب الإلغاء…"
+
+#: admin/class-prompterless-admin.php:145
+#: admin/class-prompterless-admin.php:334
+msgid "Request Cancellation"
+msgstr "طلب الإلغاء"
+
+#: admin/class-prompterless-admin.php:146
+msgid "Request cancellation at the end of your current billing period?"
+msgstr "هل تريد طلب الإلغاء في نهاية فترة الفوترة الحالية؟"
+
+#: admin/class-prompterless-admin.php:147
+msgid ""
+"Could not load the widget settings. You can still change them in your "
+"Prompterless dashboard."
+msgstr ""
+"تعذّر تحميل إعدادات الأداة. لا يزال بإمكانك تغييرها من لوحة تحكم "
+"Prompterless."
+
+#: admin/class-prompterless-admin.php:148
+#: admin/class-prompterless-admin.php:920
+msgid "Save widget settings"
+msgstr "حفظ إعدادات الأداة"
+
+#: admin/class-prompterless-admin.php:149
+msgid ""
+"This widget only answers on other domains, so visitors on this site cannot "
+"chat yet."
+msgstr ""
+"هذه الأداة لا تعمل إلا على نطاقات أخرى، لذا لا يمكن لزوار هذا الموقع الدردشة"
+" بعد."
+
+#: admin/class-prompterless-admin.php:150
+msgid "Please enter a valid email address, or leave it empty."
+msgstr "يرجى إدخال بريد إلكتروني صالح، أو ترك الحقل فارغًا."
+
+#: admin/class-prompterless-admin.php:151
+msgid "Status:"
+msgstr "الحالة:"
+
+#: admin/class-prompterless-admin.php:152
+msgid "Cycle:"
+msgstr "دورة الفوترة:"
+
+#: admin/class-prompterless-admin.php:153
+msgid "Provider:"
+msgstr "مزوّد الدفع:"
+
+#: admin/class-prompterless-admin.php:154
+msgid "Cancellation is scheduled for the end of your billing period."
+msgstr "تمت جدولة الإلغاء في نهاية فترة الفوترة."
+
+#: admin/class-prompterless-admin.php:155
+msgid "Current period ends:"
+msgstr "تنتهي الفترة الحالية في:"
+
+#: admin/class-prompterless-admin.php:156
+msgid "inactive"
+msgstr "غير نشطة"
+
+#. translators: %d: number of pages synced.
+#: admin/class-prompterless-admin.php:158
+msgid "%d pages"
+msgstr "%d صفحة"
+
+#: admin/class-prompterless-admin.php:159
+#: admin/class-prompterless-admin.php:527
+msgid "Cancellation request sent."
+msgstr "تم إرسال طلب الإلغاء."
+
+#: admin/class-prompterless-admin.php:160
+msgid "Error"
+msgstr "خطأ"
+
+#: admin/class-prompterless-admin.php:194
+msgid "Script is active"
+msgstr "النص البرمجي نشط"
+
+#: admin/class-prompterless-admin.php:197
+msgid "AI Chat Widget & Content Sync for WordPress"
+msgstr "أداة دردشة بالذكاء الاصطناعي ومزامنة المحتوى لـ WordPress"
+
+#: admin/class-prompterless-admin.php:207
+msgid "Chat Widget"
+msgstr "أداة الدردشة"
+
+#: admin/class-prompterless-admin.php:208
+msgid ""
+"Add an AI-powered chat widget to your website that answers visitor questions"
+" 24/7."
+msgstr ""
+"أضف إلى موقعك أداة دردشة بالذكاء الاصطناعي تجيب على أسئلة الزوار على مدار "
+"الساعة."
+
+#: admin/class-prompterless-admin.php:217
+msgid "Embed is connected successfully"
+msgstr "تم ربط الأداة بنجاح"
+
+#: admin/class-prompterless-admin.php:218
+msgid "Your chat widget is live on your website."
+msgstr "أداة الدردشة تعمل الآن على موقعك."
+
+#: admin/class-prompterless-admin.php:226
+msgid "Embed Code"
+msgstr "كود التضمين"
+
+#: admin/class-prompterless-admin.php:227
+msgid ""
+"This script is automatically injected into your site. You can also copy it "
+"for manual use."
+msgstr ""
+"تتم إضافة هذا النص البرمجي إلى موقعك تلقائيًا. يمكنك أيضًا نسخه لاستخدامه "
+"يدويًا."
+
+#: admin/class-prompterless-admin.php:236
+msgid "Tip: See what your visitors are asking"
+msgstr "نصيحة: اعرف ما يسأل عنه زوارك"
+
+#: admin/class-prompterless-admin.php:237
+msgid ""
+"Your Prompterless dashboard shows the questions visitors ask, the leads your"
+" widget collected and the answers they rated."
+msgstr ""
+"تعرض لوحة تحكم Prompterless الأسئلة التي يطرحها الزوار، وجهات الاتصال التي "
+"جمعتها الأداة، والإجابات التي قيّموها."
+
+#: admin/class-prompterless-admin.php:239
+msgid "See questions, leads and feedback →"
+msgstr "عرض الأسئلة وجهات الاتصال والتقييمات ←"
+
+#: admin/class-prompterless-admin.php:249
+msgid "Recommended"
+msgstr "موصى به"
+
+#: admin/class-prompterless-admin.php:251
+#: admin/class-prompterless-admin.php:296
+msgid "Connect Your Account"
+msgstr "ربط حسابك"
+
+#: admin/class-prompterless-admin.php:252
+msgid ""
+"Sign in to your Prompterless account, select a pre-configured widget, and "
+"activate it with one click."
+msgstr ""
+"سجّل الدخول إلى حسابك في Prompterless، واختر أداة مُعدّة مسبقًا، وفعّلها "
+"بنقرة واحدة."
+
+#: admin/class-prompterless-admin.php:256
+#: admin/class-prompterless-admin.php:265
+msgid "Quick Setup with Widget ID"
+msgstr "إعداد سريع باستخدام معرّف الأداة"
+
+#: admin/class-prompterless-admin.php:257
+msgid ""
+"Enter your Widget ID and select a language to activate instantly. Ideal if "
+"you already have your Widget ID from the Prompterless dashboard."
+msgstr ""
+"أدخل معرّف الأداة واختر لغة لتفعيلها فورًا. مناسب إذا كان لديك المعرّف من "
+"لوحة تحكم Prompterless."
+
+#: admin/class-prompterless-admin.php:264
+#: admin/class-prompterless-admin.php:295
+msgid "Back to options"
+msgstr "العودة إلى الخيارات"
+
+#: admin/class-prompterless-admin.php:266
+msgid ""
+"Enter your Widget ID and choose the default language. You can find your "
+"Widget ID in the Prompterless dashboard under Embeds."
+msgstr ""
+"أدخل معرّف الأداة واختر اللغة الافتراضية. تجد المعرّف في لوحة تحكم "
+"Prompterless ضمن قسم Embeds."
+
+#: admin/class-prompterless-admin.php:268
+msgid "Embed Widget ID"
+msgstr "معرّف الأداة"
+
+#: admin/class-prompterless-admin.php:269
+msgid "e.g. abc123 or my-widget"
+msgstr "مثال: abc123 أو my-widget"
+
+#: admin/class-prompterless-admin.php:272
+msgid "Language"
+msgstr "اللغة"
+
+#: admin/class-prompterless-admin.php:301
+msgid "Connected"
+msgstr "متصل"
+
+#. translators: %1$s: user name, %2$s: user email address
+#: admin/class-prompterless-admin.php:302
+msgid "Signed in as %1$s (%2$s)"
+msgstr "تم تسجيل الدخول باسم %1$s (%2$s)"
+
+#: admin/class-prompterless-admin.php:305
+msgid "Disconnect"
+msgstr "فصل"
+
+#: admin/class-prompterless-admin.php:309
+msgid "Select a widget from your account to activate on this site."
+msgstr "اختر أداة من حسابك لتفعيلها على هذا الموقع."
+
+#: admin/class-prompterless-admin.php:312
+msgid "Widget language"
+msgstr "لغة الأداة"
+
+#: admin/class-prompterless-admin.php:320
+msgid "Refresh"
+msgstr "تحديث"
+
+#: admin/class-prompterless-admin.php:322
+msgid "Create New Widget →"
+msgstr "إنشاء أداة جديدة ←"
+
+#: admin/class-prompterless-admin.php:330
+msgid "Subscription"
+msgstr "الاشتراك"
+
+#: admin/class-prompterless-admin.php:339
+msgid "Sign in to your Prompterless account to manage your chat widgets."
+msgstr "سجّل الدخول إلى حسابك في Prompterless لإدارة أدوات الدردشة."
+
+#: admin/class-prompterless-admin.php:341
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: admin/class-prompterless-admin.php:345
+msgid "Password"
+msgstr "كلمة المرور"
+
+#: admin/class-prompterless-admin.php:348
+msgid "Show password"
+msgstr "إظهار كلمة المرور"
+
+#: admin/class-prompterless-admin.php:356
+msgid "Don't have an account?"
+msgstr "ليس لديك حساب؟"
+
+#: admin/class-prompterless-admin.php:358
+msgid "Create a free account →"
+msgstr "أنشئ حسابًا مجانيًا ←"
+
+#: admin/class-prompterless-admin.php:370
+msgid "Website Knowledge Sync"
+msgstr "مزامنة معرفة الموقع"
+
+#: admin/class-prompterless-admin.php:371
+msgid ""
+"Sync your website content so the AI chat widget can give accurate, site-"
+"specific answers. Data is stored securely and linked to your widget."
+msgstr ""
+"زامن محتوى موقعك لتقدّم أداة الدردشة إجابات دقيقة خاصة بموقعك. تُخزَّن "
+"البيانات بأمان وتُربط بأداتك."
+
+#: admin/class-prompterless-admin.php:374
+msgid "Synced"
+msgstr "تمت المزامنة"
+
+#: admin/class-prompterless-admin.php:381
+msgid ""
+"⚠️ Please sign in to your Prompterless account (using \"Connect Your "
+"Account\" above) before syncing website data."
+msgstr ""
+"⚠️ يرجى تسجيل الدخول إلى حسابك في Prompterless (عبر «ربط حسابك» أعلاه) قبل "
+"مزامنة بيانات الموقع."
+
+#: admin/class-prompterless-admin.php:385
+msgid ""
+"⚠️ Please set up a chat widget above first. Synced data will be "
+"automatically linked to your widget."
+msgstr ""
+"⚠️ يرجى إعداد أداة دردشة أعلاه أولاً. ستُربط البيانات المتزامنة بأداتك "
+"تلقائيًا."
+
+#: admin/class-prompterless-admin.php:403
+msgid ""
+"Clear all settings and start fresh. This will disconnect your account and "
+"reset all configurations."
+msgstr ""
+"امسح جميع الإعدادات وابدأ من جديد. سيتم فصل حسابك وإعادة تعيين جميع "
+"الإعدادات."
+
+#: admin/class-prompterless-admin.php:421
+#: admin/class-prompterless-admin.php:459
+#: admin/class-prompterless-admin.php:478
+#: admin/class-prompterless-admin.php:496
+#: admin/class-prompterless-admin.php:514
+#: admin/class-prompterless-admin.php:536
+#: admin/class-prompterless-admin.php:573
+#: admin/class-prompterless-admin.php:593
+#: admin/class-prompterless-admin.php:625
+#: admin/class-prompterless-admin.php:636
+#: admin/class-prompterless-admin.php:681
+#: admin/class-prompterless-admin.php:702
+#: admin/class-prompterless-admin.php:738
+#: admin/class-prompterless-admin.php:936
+#: admin/class-prompterless-admin.php:958
+msgid "Permission denied."
+msgstr "تم رفض الإذن."
+
+#: admin/class-prompterless-admin.php:428
+msgid "All fields are required."
+msgstr "جميع الحقول مطلوبة."
+
+#: admin/class-prompterless-admin.php:449
+msgid "Logged in and connected."
+msgstr "تم تسجيل الدخول والربط."
+
+#: admin/class-prompterless-admin.php:472
+msgid "Disconnected."
+msgstr "تم الفصل."
+
+#: admin/class-prompterless-admin.php:547
+msgid "Invalid Embed Widget ID format."
+msgstr "صيغة معرّف الأداة غير صالحة."
+
+#: admin/class-prompterless-admin.php:564
+msgid "Script generated! Click Integrate to activate it on your site."
+msgstr "تم إنشاء النص البرمجي! انقر على «دمج» لتفعيله على موقعك."
+
+#: admin/class-prompterless-admin.php:578
+msgid "No script saved. Please save first."
+msgstr "لا يوجد نص برمجي محفوظ. يرجى الحفظ أولاً."
+
+#: admin/class-prompterless-admin.php:585
+#: admin/class-prompterless-admin.php:617
+msgid "Activated! Your chat widget is now live on your site."
+msgstr "تم التفعيل! أداة الدردشة تعمل الآن على موقعك."
+
+#: admin/class-prompterless-admin.php:601
+msgid "Please select a widget."
+msgstr "يرجى اختيار أداة."
+
+#: admin/class-prompterless-admin.php:630
+msgid "Widget deactivated."
+msgstr "تم تعطيل الأداة."
+
+#: admin/class-prompterless-admin.php:642
+msgid ""
+"Please sign in to your Prompterless account before syncing website content."
+msgstr "يرجى تسجيل الدخول إلى حسابك في Prompterless قبل مزامنة محتوى الموقع."
+
+#: admin/class-prompterless-admin.php:647
+msgid ""
+"Please set up a chat widget first. Synced content will be linked to your "
+"widget."
+msgstr "يرجى إعداد أداة دردشة أولاً. سيُربط المحتوى المتزامن بأداتك."
+
+#. translators: %1$d: page count, %2$s: domain name
+#: admin/class-prompterless-admin.php:667
+msgid "Successfully synced %1$d pages from %2$s!"
+msgstr "تمت مزامنة %1$d صفحة من %2$s!"
+
+#: admin/class-prompterless-admin.php:732
+msgid "Plugin reset. All settings cleared."
+msgstr "تمت إعادة تعيين الإضافة ومسح جميع الإعدادات."
+
+#: admin/class-prompterless-admin.php:743
+msgid "Not connected."
+msgstr "غير متصل."
+
+#: admin/class-prompterless-admin.php:843
+msgid "Widget settings"
+msgstr "إعدادات الأداة"
+
+#: admin/class-prompterless-admin.php:846
+msgid ""
+"Theme, answer length, feedback buttons and the lead form are set in your "
+"Prompterless dashboard. Connect your account on this page to change them "
+"without leaving WordPress."
+msgstr ""
+"يتم ضبط المظهر وطول الإجابات وأزرار التقييم ونموذج جهات الاتصال من لوحة تحكم"
+" Prompterless. اربط حسابك في هذه الصفحة لتغييرها دون مغادرة WordPress."
+
+#: admin/class-prompterless-admin.php:848
+msgid "Open widget settings →"
+msgstr "فتح إعدادات الأداة ←"
+
+#: admin/class-prompterless-admin.php:852
+msgid "Allow this site"
+msgstr "السماح لهذا الموقع"
+
+#: admin/class-prompterless-admin.php:854
+msgid "Loading widget settings…"
+msgstr "جارٍ تحميل إعدادات الأداة…"
+
+#: admin/class-prompterless-admin.php:858
+msgid "Theme"
+msgstr "المظهر"
+
+#: admin/class-prompterless-admin.php:860
+msgid "Light"
+msgstr "فاتح"
+
+#: admin/class-prompterless-admin.php:861
+msgid "Dark"
+msgstr "داكن"
+
+#: admin/class-prompterless-admin.php:862
+msgid "Match the visitor’s device"
+msgstr "حسب جهاز الزائر"
+
+#: admin/class-prompterless-admin.php:866
+msgid "Answer length"
+msgstr "طول الإجابات"
+
+#: admin/class-prompterless-admin.php:868
+msgid "Short (recommended)"
+msgstr "قصيرة (موصى بها)"
+
+#: admin/class-prompterless-admin.php:869
+msgid "Normal"
+msgstr "عادية"
+
+#: admin/class-prompterless-admin.php:870
+msgid "Detailed"
+msgstr "مفصّلة"
+
+#: admin/class-prompterless-admin.php:874
+msgid "Position"
+msgstr "الموضع"
+
+#: admin/class-prompterless-admin.php:876
+msgid "Bottom right"
+msgstr "أسفل اليمين"
+
+#: admin/class-prompterless-admin.php:877
+msgid "Bottom left"
+msgstr "أسفل اليسار"
+
+#: admin/class-prompterless-admin.php:881
+msgid "Main colour"
+msgstr "اللون الرئيسي"
+
+#: admin/class-prompterless-admin.php:886
+msgid "Title"
+msgstr "العنوان"
+
+#: admin/class-prompterless-admin.php:890
+msgid "Welcome message"
+msgstr "رسالة الترحيب"
+
+#: admin/class-prompterless-admin.php:894
+msgid "Show “helpful / not helpful” buttons under answers"
+msgstr "إظهار زرَّي «مفيد / غير مفيد» أسفل الإجابات"
+
+#: admin/class-prompterless-admin.php:898
+msgid "Ask visitors for their contact details (lead form)"
+msgstr "طلب بيانات التواصل من الزوار (نموذج جهات الاتصال)"
+
+#: admin/class-prompterless-admin.php:902
+msgid "Show the form after this many answers"
+msgstr "إظهار النموذج بعد هذا العدد من الإجابات"
+
+#: admin/class-prompterless-admin.php:906
+msgid "Form message"
+msgstr "رسالة النموذج"
+
+#: admin/class-prompterless-admin.php:907
+msgid "Leave your email and we’ll get back to you."
+msgstr "اترك بريدك الإلكتروني وسنتواصل معك."
+
+#: admin/class-prompterless-admin.php:910
+msgid "Also ask for a phone number"
+msgstr "طلب رقم الهاتف أيضًا"
+
+#: admin/class-prompterless-admin.php:913
+msgid "Email me new leads at"
+msgstr "أرسل جهات الاتصال الجديدة إلى"
+
+#: admin/class-prompterless-admin.php:916
+msgid ""
+"Leads are stored in your Prompterless account. Mention this in your site’s "
+"privacy policy."
+msgstr ""
+"تُخزَّن جهات الاتصال في حسابك على Prompterless. اذكر ذلك في سياسة الخصوصية "
+"لموقعك."
+
+#: admin/class-prompterless-admin.php:921
+msgid "More settings in your dashboard →"
+msgstr "مزيد من الإعدادات في لوحة التحكم ←"
+
+#: admin/class-prompterless-admin.php:941
+#: admin/class-prompterless-admin.php:963
+msgid "No widget is set up yet."
+msgstr "لم يتم إعداد أي أداة بعد."
+
+#: admin/class-prompterless-admin.php:1017
+msgid "Widget settings saved. Visitors see the change within a few minutes."
+msgstr "تم حفظ إعدادات الأداة. سيرى الزوار التغيير خلال دقائق."

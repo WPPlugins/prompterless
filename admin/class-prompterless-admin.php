@@ -148,6 +148,16 @@ class Prompterless_Admin {
 					'saveSettings'         => __( 'Save widget settings', 'prompterless' ),
 					'siteNotAllowed'       => __( 'This widget only answers on other domains, so visitors on this site cannot chat yet.', 'prompterless' ),
 					'invalidEmail'         => __( 'Please enter a valid email address, or leave it empty.', 'prompterless' ),
+					'statusLabel'          => __( 'Status:', 'prompterless' ),
+					'cycleLabel'           => __( 'Cycle:', 'prompterless' ),
+					'providerLabel'        => __( 'Provider:', 'prompterless' ),
+					'cancelScheduled'      => __( 'Cancellation is scheduled for the end of your billing period.', 'prompterless' ),
+					'periodEnds'           => __( 'Current period ends:', 'prompterless' ),
+					'inactive'             => __( 'inactive', 'prompterless' ),
+					/* translators: %d: number of pages synced. */
+					'pagesCount'           => __( '%d pages', 'prompterless' ),
+					'cancelSent'           => __( 'Cancellation request sent.', 'prompterless' ),
+					'error'                => __( 'Error', 'prompterless' ),
 				),
 			)
 		);

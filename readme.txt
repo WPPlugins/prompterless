@@ -3,7 +3,7 @@ Contributors: khircom
 Tags: chatbot, ai chat, chat widget, customer support, lead generation
 Requires at least: 5.8
 Tested up to: 7.2
-Stable tag: 3.1.0
+Stable tag: 3.2.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -20,7 +20,8 @@ Deploy an AI-powered chat widget on your website that:
 
 * **Answers visitor questions** — using your site's own content as context
 * **Runs 24/7** — no live agents needed
-* **Supports multiple languages** — English, French, and more
+* **Speaks your visitors' language** — the widget answers in English, French, Arabic, Spanish and nine more languages
+* **Admin in your language** — the settings page is translated into French, Arabic and Spanish
 * **Works with every theme** — a single lightweight script tag, no frontend framework required
 * **Keeps answers short** — choose short, normal or detailed answers
 * **Collects leads** — optionally asks visitors for their email (and phone) after a few answers, and emails you each new lead
@@ -156,6 +157,10 @@ Go to **Settings → Prompterless**, scroll to the bottom, and click **Reset Plu
 
 == Changelog ==
 
+= 3.2.0 =
+* New: French, Arabic and Spanish translations of the settings page.
+* The subscription and sync status lines on the settings page are now translatable too.
+
 = 3.1.0 =
 * New: change the widget's theme (light, dark, automatic), colour, position, title, welcome message, answer length, feedback buttons and lead form from the WordPress admin.
 * New: warning and one-click fix when the widget is limited to other domains.
@@ -186,6 +191,9 @@ Go to **Settings → Prompterless**, scroll to the bottom, and click **Reset Plu
 * Initial release.
 
 == Upgrade Notice ==
+
+= 3.2.0 =
+The settings page is now available in French, Arabic and Spanish.
 
 = 3.1.0 =
 Edit the widget's theme, answer length, feedback buttons and lead form from WordPress, and website sync now works for widgets picked from your account.

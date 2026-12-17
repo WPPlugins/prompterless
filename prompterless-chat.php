@@ -3,7 +3,7 @@
  * Plugin Name: Prompterless
  * Plugin URI:  https://prompterless.com/lp/wordpress-chatbot
  * Description: Add an AI-powered chat widget to your WordPress site and sync your content for smarter AI answers.
- * Version:     3.1.0
+ * Version:     3.2.0
  * Author:      Prompterless
  * Author URI:  https://prompterless.com
  * License:     GPL-2.0-or-later
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PROMPTERLESS_CHAT_VERSION', '3.1.0' );
+define( 'PROMPTERLESS_CHAT_VERSION', '3.2.0' );
 define( 'PROMPTERLESS_CHAT_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PROMPTERLESS_CHAT_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
@@ -44,6 +44,27 @@ require_once PROMPTERLESS_CHAT_PLUGIN_DIR . 'admin/class-prompterless-admin.php'
 function prompterless_log( $message ) {
 	if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
 		error_log( $message ); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+	}
+}
+
+// ── Translations ─────────────────────────────────────────────────────────────
+
+add_action( 'init', 'prompterless_load_bundled_translations' );
+
+/**
+ * Load the French, Arabic and Spanish translations shipped in /languages.
+ *
+ * A language pack from translate.wordpress.org, when one exists for the site's
+ * language, is preferred and loaded by WordPress itself.
+ */
+function prompterless_load_bundled_translations() {
+	$locale = determine_locale();
+	if ( file_exists( WP_LANG_DIR . '/plugins/prompterless-' . $locale . '.mo' ) ) {
+		return;
+	}
+	$mofile = PROMPTERLESS_CHAT_PLUGIN_DIR . 'languages/prompterless-' . $locale . '.mo';
+	if ( is_readable( $mofile ) ) {
+		load_textdomain( 'prompterless', $mofile, $locale );
 	}
 }
 
