@@ -1,0 +1,1045 @@
+/**
+ * Prompterless Chat — Admin Styles v3 (Redesign)
+ * Brand: primary #667eea, secondary #764ba2, dark #0f172a
+ */
+
+/* ── Layout ───────────────────────────────────────────────── */
+
+.prompterless-wrap {
+    max-width: 760px;
+    margin: 20px auto 40px;
+}
+
+.prompterless-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+    padding: 32px 0 0;
+}
+
+.prompterless-subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+    margin: 0 0 32px;
+    font-weight: 400;
+}
+
+.prompterless-logo {
+    font-size: 28px;
+}
+
+/* ── Green Dot (Title Indicator) ──────────────────────────── */
+
+.prompterless-green-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    animation: prompterless-pulse 2s ease-in-out infinite;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+/* ── Active Banner ────────────────────────────────────────── */
+
+.prompterless-active-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+    border: 1px solid #86efac;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.prompterless-active-banner-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+    min-width: 0;
+}
+
+.prompterless-active-pulse {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.3);
+    animation: prompterless-pulse 2s ease-in-out infinite;
+    flex-shrink: 0;
+}
+
+.prompterless-active-banner strong {
+    display: block;
+    font-size: 14px;
+    color: #166534;
+    margin-bottom: 2px;
+}
+
+.prompterless-active-url {
+    display: block;
+    font-size: 12px;
+    color: #15803d;
+    background: rgba(34, 197, 94, 0.1);
+    padding: 3px 8px;
+    border-radius: 4px;
+    word-break: break-all;
+    max-width: 420px;
+}
+
+.prompterless-btn-deactivate {
+    background: #fff !important;
+    border-color: #ef4444 !important;
+    color: #ef4444 !important;
+    font-weight: 600;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.prompterless-btn-deactivate:hover {
+    background: #fef2f2 !important;
+    border-color: #dc2626 !important;
+}
+
+/* ── Option Cards (Two Big Cards) ─────────────────────────── */
+
+.prompterless-options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.prompterless-option-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 36px 24px 32px;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    position: relative;
+}
+
+.prompterless-option-recommended {
+    border-color: #22c55e;
+    background: linear-gradient(180deg, #f0fdf4 0%, #fff 100%);
+}
+
+.prompterless-recommended-badge {
+    position: absolute;
+    top: -11px;
+    right: 16px;
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.prompterless-option-card:hover {
+    border-color: #667eea;
+    background: linear-gradient(180deg, #f8faff 0%, #fff 100%);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.15);
+    transform: translateY(-3px);
+}
+
+.prompterless-option-icon {
+    font-size: 44px;
+    line-height: 1;
+}
+
+.prompterless-option-title {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    margin: 0 !important;
+}
+
+.prompterless-option-desc {
+    font-size: 13.5px !important;
+    color: #64748b !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 640px) {
+    .prompterless-options-grid {
+        grid-template-columns: 1fr;
+    }
+    .prompterless-active-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ── Panels ───────────────────────────────────────────────── */
+
+.prompterless-panel {
+    margin-bottom: 16px;
+}
+
+/* ── Integrate Button ─────────────────────────────────────── */
+
+.prompterless-btn-integrate {
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;
+    border-color: #22c55e !important;
+    color: #fff !important;
+    font-weight: 700;
+    padding: 10px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-shadow: none !important;
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.3);
+    transition: opacity 0.2s;
+    margin-top: 12px;
+}
+
+.prompterless-btn-integrate:hover,
+.prompterless-btn-integrate:focus {
+    opacity: 0.9;
+    color: #fff !important;
+}
+
+.prompterless-btn-integrate:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ── Cards ────────────────────────────────────────────────── */
+
+.prompterless-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.2s;
+}
+
+.prompterless-card:hover {
+    border-color: #667eea;
+}
+
+.prompterless-card h2 {
+    margin: 0 0 12px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.prompterless-card p {
+    margin: 0 0 12px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.prompterless-subscription-panel h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #0f172a;
+}
+
+.prompterless-subscription-panel .prompterless-notice {
+    margin-top: 12px;
+}
+
+.prompterless-step-desc {
+    color: #64748b !important;
+    font-size: 13.5px !important;
+    line-height: 1.6 !important;
+    margin: -4px 0 16px !important;
+}
+
+/* ── Auth Tabs ────────────────────────────────────────────── */
+
+.prompterless-auth-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.prompterless-tab {
+    padding: 10px 24px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.prompterless-tab:hover {
+    color: #667eea;
+}
+
+.prompterless-tab.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+}
+
+.prompterless-tab-content {
+    display: none;
+}
+
+.prompterless-tab-content.active {
+    display: block;
+}
+
+/* ── Password Toggle ──────────────────────────────────────── */
+
+.prompterless-password-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.prompterless-password-wrap input.regular-text {
+    width: 100%;
+    max-width: none;
+    padding-right: 40px;
+}
+
+.prompterless-toggle-password {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    padding: 4px;
+    color: #64748b;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.prompterless-toggle-password:hover {
+    opacity: 1;
+}
+
+.prompterless-toggle-password:focus {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+    border-radius: 3px;
+}
+
+/* ── Form Fields ──────────────────────────────────────────── */
+
+.prompterless-field {
+    margin-bottom: 14px;
+}
+
+.prompterless-field label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: #334155;
+    margin-bottom: 4px;
+}
+
+.prompterless-field input.regular-text,
+.prompterless-field select.regular-text {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.prompterless-field input.regular-text:focus,
+.prompterless-field select.regular-text:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+.prompterless-info {
+    padding: 12px 16px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    color: #1e40af;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+
+.prompterless-btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-color: #667eea !important;
+    color: #fff !important;
+    font-weight: 600;
+    padding: 8px 24px;
+    border-radius: 6px;
+    text-shadow: none !important;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+    transition: opacity 0.2s;
+}
+
+.prompterless-btn-primary:hover,
+.prompterless-btn-primary:focus {
+    opacity: 0.9;
+    color: #fff !important;
+}
+
+.prompterless-btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.prompterless-btn-disconnect {
+    background: #fff !important;
+    border-color: #e11d48 !important;
+    color: #e11d48 !important;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.prompterless-btn-disconnect:hover {
+    background: #fff1f2 !important;
+}
+
+/* ── Connected Info ───────────────────────────────────────── */
+
+.prompterless-connected-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 0;
+}
+
+.prompterless-status-indicator {
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    max-width: 12px;
+    max-height: 12px;
+    border-radius: 50%;
+    background: #22c55e;
+    display: inline-block;
+    flex-shrink: 0;
+    flex-grow: 0;
+    align-self: center;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+    animation: prompterless-pulse 2s ease-in-out infinite;
+}
+
+.prompterless-connected-info div {
+    flex: 1;
+}
+
+.prompterless-connected-info strong {
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.prompterless-connected-info p {
+    margin: 2px 0 0;
+    color: #475569;
+    font-size: 13px;
+}
+
+@keyframes prompterless-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+/* ── Selectable Lists ─────────────────────────────────────── */
+
+.prompterless-list {
+    margin-bottom: 12px;
+}
+
+.prompterless-list-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.prompterless-list-item:hover {
+    border-color: #667eea;
+    background: #f8faff;
+}
+
+.prompterless-list-item.selected {
+    border-color: #667eea;
+    background: #eff6ff;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+.prompterless-list-item strong {
+    color: #0f172a;
+    font-size: 14px;
+}
+
+.prompterless-list-item .item-desc {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.prompterless-actions-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.prompterless-loading,
+.prompterless-empty {
+    color: #94a3b8;
+    font-size: 13px;
+    font-style: italic;
+    padding: 16px 0;
+}
+
+/* ── Script Preview ───────────────────────────────────────── */
+
+.prompterless-script-preview {
+    background: #0f172a;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+}
+
+.prompterless-script-preview code {
+    color: #a5f3fc;
+    font-family: 'SF Mono', 'Consolas', 'Monaco', monospace;
+    font-size: 13px;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* ── Widget Controls ──────────────────────────────────────── */
+
+.prompterless-control-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.prompterless-toggle-btn {
+    border-radius: 20px !important;
+    padding: 6px 18px !important;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.prompterless-toggle-btn.active {
+    background: #dcfce7 !important;
+    border-color: #22c55e !important;
+    color: #166534 !important;
+}
+
+.prompterless-info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.prompterless-info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.prompterless-info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    min-width: 80px;
+}
+
+.info-value {
+    font-size: 14px;
+    color: #0f172a;
+    flex: 1;
+}
+
+/* ── Coming Soon ──────────────────────────────────────────── */
+
+.prompterless-coming-soon {
+    text-align: center;
+    padding: 24px 16px;
+    color: #64748b;
+}
+
+.prompterless-coming-soon p {
+    color: #64748b;
+}
+
+/* ── Notices ──────────────────────────────────────────────── */
+
+.prompterless-notice {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-top: 12px;
+    line-height: 1.4;
+}
+
+.prompterless-notice-success {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+.prompterless-notice-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+}
+
+/* ── Meta Text ────────────────────────────────────────────── */
+
+.prompterless-meta {
+    color: #94a3b8 !important;
+    font-size: 12px !important;
+}
+
+/* ── Select ───────────────────────────────────────────────── */
+
+#prompterless-embed-select {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+}
+
+/* ── Reset Button ─────────────────────────────────────────── */
+
+.prompterless-btn-reset {
+    background: #fff !important;
+    border-color: #dc2626 !important;
+    color: #dc2626 !important;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.prompterless-btn-reset:hover {
+    background: #fef2f2 !important;
+    border-color: #b91c1c !important;
+    color: #b91c1c !important;
+}
+
+.prompterless-btn-reset:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.prompterless-reset-card {
+    border-color: #fecaca;
+    background: #fffbfb;
+}
+
+.prompterless-reset-card:hover {
+    border-color: #dc2626;
+}
+
+/* ── Back Button ──────────────────────────────────────────── */
+
+.prompterless-back-btn {
+    display: inline-block;
+    background: none;
+    border: none;
+    color: #667eea;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 16px;
+    transition: color 0.2s;
+}
+
+.prompterless-back-btn:hover {
+    color: #764ba2;
+}
+
+/* ── Website Scraper ─────────────────────────────────────── */
+.prompterless-scraper-card { border-left: 4px solid #667eea; }
+.prompterless-scraper-status { margin: 12px 0; padding: 10px 14px; background: #f0fdf4; border-radius: 6px; border: 1px solid #bbf7d0; }
+/* ── Tip Card ─────────────────────────────────────────────── */
+.prompterless-tip-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    padding: 16px 20px;
+}
+.prompterless-tip-icon {
+    font-size: 22px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+.prompterless-tip-content strong {
+    display: block;
+    font-size: 14px;
+    color: #1e3a5f;
+    margin-bottom: 4px;
+}
+.prompterless-tip-content p {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #334155;
+    line-height: 1.5;
+}
+.prompterless-tip-link {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+}
+.prompterless-tip-link:hover {
+    text-decoration: underline;
+    color: #1d4ed8;
+}
+
+.prompterless-scraper-status-info { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; color: #334155; }
+.prompterless-scraper-badge { background: #22c55e; color: #fff; padding: 2px 10px; border-radius: 100px; font-size: 12px; font-weight: 600; }
+.prompterless-scraper-actions { margin-top: 14px; display: flex; align-items: center; }
+
+/* ── Offer Cards (Two-Section Layout) ──────────────────── */
+
+.prompterless-offer {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 28px 24px 24px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.2s;
+}
+
+.prompterless-offer:hover {
+    border-color: #cbd5e1;
+}
+
+.prompterless-offer-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.prompterless-offer-icon {
+    font-size: 32px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.prompterless-offer-header h2 {
+    margin: 0 0 4px !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+}
+
+.prompterless-offer-header p {
+    margin: 0 !important;
+    font-size: 14px !important;
+    color: #64748b !important;
+    line-height: 1.5 !important;
+}
+
+/* Cards inside offers should not add top margin */
+.prompterless-offer .prompterless-card {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.prompterless-offer .prompterless-options-grid {
+    margin-bottom: 16px;
+}
+
+/* Subsection divider inside offer */
+.prompterless-subsection h3 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+@media (max-width: 640px) {
+    .prompterless-offer {
+        padding: 20px 16px 16px;
+    }
+    .prompterless-offer-header {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* ── Auto-Setup Overlay ────────────────────────────── */
+.prompterless-auto-setup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100000;
+    backdrop-filter: blur(4px);
+}
+.prompterless-auto-setup-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 48px 40px;
+    max-width: 480px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+    animation: autoSetupSlideIn 0.3s ease-out;
+}
+@keyframes autoSetupSlideIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.prompterless-auto-setup-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+.prompterless-auto-setup-card h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px;
+}
+.prompterless-auto-setup-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 28px;
+}
+.prompterless-auto-setup-progress {
+    margin-bottom: 28px;
+}
+.prompterless-auto-setup-bar {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.prompterless-auto-setup-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+.prompterless-auto-setup-steps {
+    text-align: left;
+    margin: 0 auto;
+    max-width: 320px;
+}
+.prompterless-auto-setup-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    color: #94a3b8;
+    transition: color 0.3s;
+}
+.prompterless-auto-setup-step.active {
+    color: #0f172a;
+    font-weight: 500;
+}
+.prompterless-auto-setup-step.done {
+    color: #16a34a;
+}
+.prompterless-auto-setup-step .step-icon {
+    font-size: 18px;
+    width: 24px;
+    text-align: center;
+}
+
+/* ── Setup Choice Section ─────────────────────────────── */
+.prompterless-setup-choice {
+    text-align: center;
+    padding: 20px 0;
+    max-width: 720px;
+    margin: 0 auto;
+}
+.prompterless-setup-choice h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px;
+}
+.prompterless-setup-choice-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 32px;
+}
+.prompterless-setup-options {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.prompterless-setup-option {
+    background: #fff;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 28px 24px;
+    width: 200px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+    position: relative;
+}
+.prompterless-setup-option:hover {
+    border-color: #22c55e;
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.15);
+    transform: translateY(-2px);
+}
+.prompterless-setup-option.recommended {
+    border-color: #22c55e;
+    background: linear-gradient(135deg, #f0fdf4, #fff);
+    box-shadow: 0 4px 16px rgba(34, 197, 94, 0.12);
+}
+.recommended-badge {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #22c55e;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.prompterless-setup-option .option-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+.prompterless-setup-option h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0 0 8px;
+}
+.prompterless-setup-option p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Responsive: stack setup options vertically on small screens */
+@media (max-width: 600px) {
+    .prompterless-setup-options {
+        flex-direction: column;
+        align-items: center;
+    }
+    .prompterless-setup-option {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+/* ── Widget settings ─────────────────────────────────────── */
+.prompterless-widget-settings h3 {
+	margin: 0 0 12px;
+	font-size: 15px;
+	font-weight: 600;
+	color: #0f172a;
+}
+.prompterless-ws-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 0 16px;
+}
+.prompterless-ws-grid select,
+.prompterless-ws-grid input[type="color"] {
+	width: 100%;
+	max-width: 100%;
+}
+.prompterless-ws-grid input[type="color"] {
+	height: 32px;
+	padding: 2px;
+}
+.prompterless-check {
+	margin: 8px 0;
+}
+.prompterless-leads {
+	margin: 12px 0;
+	padding: 8px 14px 4px;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+}
+.prompterless-leads legend {
+	padding: 0 6px;
+	font-weight: 600;
+}
+.prompterless-ws-more {
+	margin-left: 12px;
+}
+#ws-site-warning .button {
+	margin-left: 8px;
+}
+.prompterless-list-item:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
